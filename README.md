@@ -42,8 +42,6 @@ Compare replies, latency and throughput across models. Repeat a prompt, separate
 
 ## Connections and Paths
 
-<p align="center"><img src="assets/heartbeat.webp" width="580" alt="The scrolling dot-matrix heartbeat on an Ollama connection card"></p>
-
 Check Ollama, provider, agent and Python availability at a glance. The heartbeat scrolls between measurements. Slow responses turn amber, retries turn grey and an offline connection turns red.
 
 On Windows, **Settings → Paths** opens app and data folders, creates a portable copy, and lets you change storage locations, the project browser home, Python and OpenCode. Changes take effect after restart. Existing data stays in place.
