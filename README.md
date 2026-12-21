@@ -1,28 +1,52 @@
-<p align="center"><img src="assets/aether-orbits.webp" width="1120" alt="Neural Aether 3.0.1 Singularity — AI execution observatory"></p>
+<p align="center"><img src="assets/aether-orbits.webp" width="1120" alt="Neural Aether 4.0.0 Singularity — AI execution observatory"></p>
 
-<p align="center">Run a model, code with an agent, or trace a Python workflow in one local-first workspace.</p>
+<p align="center"><strong>Neural Aether 4.0 · Singularity</strong><br>Chat with a model, review an agent’s work and trace a Python workflow in one workspace.</p>
 
-<p align="center"><a href="#follow-a-response-through-the-field">Inference</a> · <a href="#inside-the-workbench">Workbench</a> · <a href="#one-field-four-structures">Visual Director</a></p>
+<p align="center"><a href="#chat">Chat</a> · <a href="#agentic-studio">Agents</a> · <a href="#workflow-studio">Workflows</a> · <a href="#performance-lab">Labs</a> · <a href="#connections-and-paths">Connections</a> · <a href="#one-field-four-structures">Visual Director</a></p>
 
-## Follow a response through the field
+## Chat
 
-Send a prompt. As text arrives, the field lights up along the path from input to model to output.
+Watch the field react as a reply arrives. Dock it beside the conversation, float it over your work, hide it or go full screen.
 
-![A scripted conversation streaming beside Aether’s animated field](assets/inference-live.webp)
+![The built-in scripted demo streaming a reply beside Aether Nexus](assets/inference-live.webp)
 
-*Recorded in Inference Core using the built-in scripted demo. Aether also supports live inference through Ollama and compatible cloud endpoints.*
+*Shown in demo mode.* Connect Ollama or a compatible endpoint for live inference. Attach files, switch models mid-thread, edit a prompt or branch from a reply. Save generation presets, request JSON and inspect context and usage per turn.
 
-## Inside the workbench
+## Agentic Studio
 
-| Agentic Studio | Workflow Studio |
+Choose **Aether** or **OpenCode ACP**. Ask about a project, turn a plan into a build, and review edits and commands. Reopen a conversation with its tool history and restore the original setup.
+
+![Aether reports a corrected clamp function and passing JavaScript tests in a sample project](assets/agent-detail.webp)
+
+Aether can rank relevant files, keep project notes, compress long conversations and roll back a run’s edits. **Staged Workflow** passes a task through Plan, Develop and Review.
+
+## Workflow Studio
+
+Start with one of five templates or connect nodes yourself. Validate the graph, generate Python and run it in your project environment with LangChain or LangGraph.
+
+| Design a branch | Follow the executed path |
 | --- | --- |
-| Plan a change with the native coding agent, review its diff, then approve the edit. OpenCode ACP is also available. | Run Python, LangChain or LangGraph in the project interpreter. Select a trace event to inspect exactly what the run emitted. |
-| ![Agentic Studio task, mode and runtime controls](assets/agent-detail.webp) | ![Completed Python trace with the selected stdout event](assets/trace-detail.webp) |
-| **Performance Lab** | **Token Observatory** |
-| Inspect frame time, draw calls and model memory, then run a repeatable prompt benchmark. | Inspect text chunks in arrival order, alongside timing and provider-reported token counts. |
-| ![Renderer measurements in Performance Lab](assets/lab-detail.webp) | ![Individual arrivals in the stream inspector](assets/token-detail.webp) |
+| ![A priority condition routes into Urgent or Routine](assets/builder-detail.webp) | ![An actual run follows the urgent branch in the trace viewer](assets/trace-detail.webp) |
 
-**Staged Workflow** passes a task through Plan, Develop and Review. Each stage receives the previous stage’s output.
+Inspect inputs, outputs, timing and usage step by step. Replay a trace, compare runs, correct failed inputs or resume an approval checkpoint.
+
+## Performance Lab
+
+Compare replies, latency and throughput across models. Repeat a prompt, separate warm-ups from measured runs and export the results.
+
+![Elapsed time for Qwen 3.5 4B and Gemma 4 12B in a local arithmetic run](assets/lab-detail.webp)
+
+| Token Observatory | System |
+| --- | --- |
+| ![Stream timing and provider-reported token counts](assets/token-detail.webp) | Inspect individual text arrivals alongside provider-reported token counts. Track renderer frame time, draw calls and model memory while you work. |
+
+## Connections and Paths
+
+<p align="center"><img src="assets/heartbeat.webp" width="580" alt="The scrolling dot-matrix heartbeat on an Ollama connection card"></p>
+
+Check Ollama, provider, agent and Python availability at a glance. The heartbeat scrolls between measurements. Slow responses turn amber, retries turn grey and an offline connection turns red.
+
+On Windows, **Settings → Paths** opens app and data folders, creates a portable copy, and lets you change storage locations, the project browser home, Python and OpenCode. Changes take effect after restart. Existing data stays in place.
 
 ## One field, four structures
 
@@ -38,4 +62,4 @@ Prefer a quieter scene? Choose [Mono](assets/scene-mono.webp), reduce motion, or
 
 ---
 
-<p align="center"><sub>Neural Aether · In development · Made by <a href="https://github.com/Jai-2077">Jai</a></sub></p>
+<p align="center"><sub>Windows desktop · 4.0 release candidate · Made by <a href="https://github.com/Jai-2077">Jai</a></sub></p>
